@@ -1,8 +1,24 @@
 ---
 title: Boris R. Fernandez Astro
 subtitle: HD Map Engineer · LiDAR & Photogrammetry Specialist
-description: Boris R. Fernandez Astro builds lane-level Lanelet2 HD maps for autonomous vehicles, and processes airborne and mobile LiDAR, photogrammetry and geodetic data.
+description: Boris R. Fernandez Astro delivers lane-level inputs for autonomous trucking HD maps and specializes in map QC, LiDAR and photogrammetry.
 ---
+
+::::{grid} 1 3 3 3
+
+:::{card} 320 km
+3D lane-level cartography delivered as HD map inputs for autonomous trucking corridors
+:::
+
+:::{card} 4,413 ha
+Airborne LiDAR in Columbus, Ohio, with 85% of points classified automatically using deep learning
+:::
+
+:::{card} 18 airborne campaigns
+Leica ALS70/ALS80 LiDAR sensor operator, 2016–2017
+:::
+
+::::
 
 ::::{grid} 1 1 2 2
 
@@ -19,38 +35,37 @@ description: Boris R. Fernandez Astro builds lane-level Lanelet2 HD maps for aut
 
 **HD Map Engineer** | **LiDAR & Photogrammetry Specialist**
 
-GIS Specialist, U.S. based company — HD mapping for autonomous vehicles
-
-Founder & Principal Geospatial Engineer, Astro Geomática
-
 La Paz, Bolivia · 16°30′S 68°09′W · UTC−4
 
 [astrogeomatica@gmail.com](mailto:astrogeomatica@gmail.com)
 
-**Focus:** Lanelet2 lane networks for autonomous vehicles, airborne and mobile LiDAR, photogrammetry, geodesy and map projections, 3D geospatial workflows
+**Focus:** Lane-level HD map inputs, lane connectivity, map QC with Python and SQL, and LiDAR processing with TerraScan
 
 [astrogeomatics.com](https://astrogeomatics.com/) |
 [CV (PDF)](cv.pdf) |
 [Versión en español](pages/cv-es) |
-[LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/) |
-[Upwork (on request)](mailto:astrogeomatica@gmail.com?subject=Upwork%20profile%20link%20request)
+[LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/)
 
 :::
 ::::
 
 ---
 
-## By the Numbers
+## Professional Experience
 
-::::{grid} 2 2 3 3
+- **Jul 2025 – present** · GIS Specialist, HD Mapping · U.S. autonomous trucking company (under NDA)
+- **Nov 2021 – present** · Founder & Principal Geospatial Engineer · Astro Geomática
+- **2016–2026** · Geographic Engineering faculty · Escuela Militar de Ingeniería (EMI)
+- **2022–2024** · LiDAR and Photogrammetry Consultant · Servicio Nacional de Aerofotogrametría
+- **Dec 2015 – Dec 2018** · Head of Project Evaluation · Servicio Nacional de Aerofotogrametría
 
-:::{card} 320 km
-3D HD cartography delivered for autonomous trucking corridors
-:::
+[Full experience and education →](pages/about)
 
-:::{card} 4,413 ha
-Airborne LiDAR classified to 85 % with deep learning (Columbus, Ohio)
-:::
+---
+
+## Additional Results
+
+::::{grid} 2 2 4 4
 
 :::{card} 385 km²
 ALS LiDAR processed as project manager
@@ -58,10 +73,6 @@ ALS LiDAR processed as project manager
 
 :::{card} 1,096 km²
 Stereo-satellite DEM & ortho, 9 airport AOIs
-:::
-
-:::{card} 18
-Airborne campaigns as ALS70/ALS80 sensor operator
 :::
 
 :::{card} 14
@@ -80,10 +91,10 @@ Teaching photogrammetry, LiDAR & geodesy
 
 ::::{grid} 1 1 3 3
 
-:::{card} Lanelet2 lane networks for autonomous trucking
-Public-road corridors in the United States. Feature extraction from mobile-mapping point clouds through full lane-network assembly, intersection slicing and regulatory associations.
+:::{card} Lane-level inputs for autonomous trucking
+Road feature extraction from mobile-mapping LiDAR and imagery, lane connectivity, intersection geometry and regulatory associations for U.S. public-road corridors.
 +++
-Lanelet2 / OSM · JOSM · MMS point clouds · GeoJSON
+Map QC · Python · SQL · JOSM · GeoJSON
 :::
 
 :::{card} Airborne LiDAR & photogrammetric processing
@@ -155,6 +166,6 @@ Projects, courses and training by year
 - **2026-06-16** - Completed "Interactive web maps with PostGIS, GeoServer, Node.js and Angular", Graduate School, UPEA
 - **2025-11-17** - Taught the Python for geospatial technologies module, Graduate Unit of Geographic Engineering, UMSA
 - **2025-09-01** - Closed the LiDAR, photogrammetry and AI point cloud classification course for Educare Internacional, Peru
-- **2025-07-12** - Joined a U.S. autonomous trucking company as GIS Specialist for HD mapping of public-road corridors
+- **2025-07-12** - Started as a GIS Specialist producing HD map inputs for U.S. autonomous trucking corridors
 
 [See all news →](pages/news)

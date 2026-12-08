@@ -16,7 +16,7 @@ My applied research sits where geodesy, photogrammetry and LiDAR meet production
 
 ## Research Areas
 
-- HD mapping for autonomous vehicles (Lanelet2 / OSM lane networks)
+- Lane-level inputs for autonomous vehicle HD maps, including lane connectivity and map QC
 - Airborne and mobile LiDAR: classification, strip adjustment, DTM/DSM
 - Photogrammetry: aerial triangulation, stereo-satellite DEM, SfM and UAV/RPAS
 - Geodesy, map projections and local topographic planes

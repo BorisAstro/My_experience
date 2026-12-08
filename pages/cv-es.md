@@ -18,14 +18,13 @@ La Paz, Bolivia · 16°30′S 68°09′W · UTC−4 · Registro profesional **R.
 [astrogeomatica@gmail.com](mailto:astrogeomatica@gmail.com) ·
 [astrogeomatics.com](https://astrogeomatics.com/) ·
 [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/) ·
-[Upwork (a solicitud)](mailto:astrogeomatica@gmail.com?subject=Solicitud%20de%20perfil%20Upwork) ·
 [CV en inglés (PDF)](/cv.pdf)
 
 ---
 
 ## Perfil
 
-Construyo los mapas sobre los que circulan los vehículos autónomos, y todo lo que está aguas arriba de ellos. Desde julio de 2025 produzco **mapas HD Lanelet2 (OSM) a nivel de carril** para corredores de transporte autónomo en varios estados de EE. UU.: extracción de marcas viales, cordones, bordes de calzada, líneas de parada, señales y semáforos a partir de nubes de puntos LiDAR de sistemas móviles de mapeo, y luego el ensamblado de la red de carriles conectada — límites, líneas virtuales y de giro, líneas de corte en cada intersección, seccionamiento en los cambios de condición y las asociaciones regulatorias que vinculan carriles con semáforos y señalización.
+Desde julio de 2025 produzco **insumos a nivel de carril para mapas HD** de corredores de transporte autónomo en EE. UU. Extraigo marcas viales, cordones, bordes de calzada, líneas de parada, señales y semáforos a partir de LiDAR móvil e imágenes corregistradas. Preparo la geometría y conectividad de los carriles en las intersecciones y asocio cada carril con la señalización y los semáforos aplicables.
 
 Detrás de eso hay una década en la parte de la cadena donde realmente se decide la precisión centimétrica. Volé como **operador del sensor Leica ALS70-HP / ALS80-HP** en dieciocho campañas aerotransportadas, dirigí el procesamiento de 385 km² de LiDAR ALS y 1.096 km² de MDE y ortoimagen satelital estéreo, y controlé redes geodésicas, datums y proyecciones con el detalle suficiente como para publicar la propuesta de proyección local normalizada **LTM-PTL** para Bolivia. Docente de fotogrametría desde 2016, fundador de Astro Geomática e investigador por afición.
 
@@ -35,8 +34,8 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 
 | Magnitud | Detalle |
 |----------|---------|
-| **320 km** | Cartografía HD 3D entregada en corredores de transporte autónomo |
-| **4.413 ha** | LiDAR aerotransportado clasificado al 85 % con deep learning (Columbus, Ohio) |
+| **320 km** | Cartografía 3D a nivel de carril entregada como insumo para mapas HD de corredores de transporte autónomo |
+| **4.413 ha** | LiDAR aerotransportado en Columbus, Ohio, con el 85% de la nube clasificada automáticamente mediante deep learning |
 | **385 km²** | LiDAR ALS y procesamiento fotogramétrico como jefe de proyecto |
 | **1.096 km²** | MDE y ortomosaicos satelitales estéreo en 9 áreas aeroportuarias |
 | **18** | Campañas aerotransportadas como operador de sensor ALS70/ALS80 |
@@ -49,7 +48,7 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 
 | Periodo | Cargo |
 |---------|-------|
-| Jul 2025--actualidad | Especialista SIG — Cartografía HD para vehículos autónomos, empresa estadounidense (remoto; EE. UU.) |
+| Jul 2025--actualidad | Especialista SIG — Cartografía HD para vehículos autónomos, empresa estadounidense de transporte autónomo de carga (bajo NDA) |
 | Nov 2021--actualidad | Fundador y Principal Ingeniero Geoespacial, Astro Geomática, La Paz |
 | 2016--2026 | Docente, Carrera de Ingeniería Geográfica, Escuela Militar de Ingeniería (EMI) |
 | 2022--2024 | Consultor especialista en LiDAR y fotogrametría, Servicio Nacional de Aerofotogrametría |
@@ -59,14 +58,14 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 
 ### Especialista SIG — Cartografía HD para vehículos autónomos
 
-**Empresa estadounidense** · remoto · EE. UU. · Jul 2025 – actualidad
+**Empresa estadounidense de transporte autónomo de carga (bajo NDA)** · remoto · Jul 2025 – actualidad
 
-- Producción de **mapas HD a nivel de carril en formato Lanelet2 / OSM** para corredores de transporte autónomo en vía pública, trabajando en JOSM y en la plataforma web del cliente.
-- Entrega de **320 km de cartografía HD 3D** a lo largo de corredores de transporte autónomo.
+- Producción de **insumos geoespaciales a nivel de carril para mapas HD** de corredores de transporte autónomo en vía pública, en JOSM y en la plataforma web del cliente.
+- Entrega de **320 km de cartografía 3D a nivel de carril** como insumo para mapas HD de corredores de transporte autónomo.
 - Extracción de elementos viales desde nubes de puntos LiDAR de sistemas móviles de mapeo e imagen corregistrada: marcas viales, cordones, bordes de calzada, líneas de parada, señales verticales y semáforos.
-- Ensamblado completo de redes de carriles — límites, líneas virtuales y de giro, líneas de corte en cada intersección, seccionamiento en los cambios de condición — y construcción de asociaciones regulatorias que vinculan carriles con semáforos, líneas de parada y señalización.
+- Preparación de la conectividad y los límites de carril, líneas virtuales y de giro, líneas de corte en intersecciones y asociaciones regulatorias que vinculan carriles con semáforos, líneas de parada y señalización.
 - Autoría de una **especificación de nomenclatura de teselas por estacionamiento de ruta** para nubes de puntos MMS: progresiva en millas a lo largo del eje de la ruta y de la trayectoria LiDAR, con techo de 2 GB por tesela, en reemplazo de la nomenclatura por grilla UTM cuadrada, de modo que el teselado siga la adquisición y la planificación de ruta.
-- Coordinación y control de calidad de un equipo propio de digitalización; entrega de documentación técnica firmada y coordinación diaria con el cliente en inglés.
+- Control de calidad cartográfico con Python y SQL, coordinación de un equipo de digitalización, entrega de documentación técnica firmada y coordinación diaria con el cliente en inglés.
 
 ### Fundador y Principal Ingeniero Geoespacial
 
@@ -74,7 +73,7 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 
 - **385 km² de procesamiento LiDAR ALS y fotogramétrico** como jefe de proyecto: creación de bloques LAS, gestión de trayectorias, ajuste de pasadas con TerraMatch, MDT a partir de nube clasificada, mosaico de ortofotos y cartografía temática CAD.
 - **1.096 km² de MDE y ortomosaicos satelitales estéreo** como jefe de proyecto: nueve áreas sobre los principales aeropuertos de Bolivia, ajuste de bloque con puntos de control y de chequeo, líneas de quiebre, MDE editado, curvas de nivel a 1 m y ortoimagen de 50 cm.
-- **4.413 ha de LiDAR aerotransportado en Columbus, Ohio (EE. UU.)**: 85 % de la nube clasificada de forma automática, combinando métodos de clasificación y segmentación con deep learning.
+- **4.413 ha de LiDAR aerotransportado en Columbus, Ohio (EE. UU.)**: 85% de la nube clasificada de forma automática, combinando métodos de clasificación y segmentación con deep learning.
 - **Tercerización de clasificación y segmentación LiDAR** para clientes de ingeniería en Perú, incluidos conjuntos de datos de inspección de corredores de transmisión eléctrica.
 - Modelado geoespacial 3D: planimetría CAD 2D extruida a modelos 3D de ciudad en ESRI CityEngine y BlenderGIS con animaciones renderizadas, y modelos imprimibles en 3D derivados de imagen, LiDAR, MDT y MDS.
 - Estaciones de trabajo virtuales GPU en AWS EC2 para picos de procesamiento; automatización en Python sobre ArcGIS, QGIS y paquetes fotogramétricos.
@@ -265,7 +264,7 @@ Producción de planimetría municipal de Cobija (Instituto Geográfico Militar);
 
 | Ámbito | Herramientas y métodos |
 |--------|------------------------|
-| Cartografía HD / vehículos autónomos | **Lanelet2 (OSM)**, JOSM, ensamblado de redes de carriles, límites de carril, líneas virtuales y de giro, líneas de corte en intersecciones, seccionamiento por cambio de condición, asociaciones regulatorias, intercambio en GeoJSON, control de calidad contra validaciones automáticas, especificaciones de teselado por estacionamiento de ruta |
+| Cartografía HD / vehículos autónomos | Insumos a nivel de carril, JOSM, conectividad y límites de carril, líneas virtuales y de giro, líneas de corte en intersecciones, asociaciones regulatorias, intercambio en GeoJSON, control de calidad con Python y SQL, especificaciones de teselado por estacionamiento de ruta |
 | Nubes de puntos | **Suite Terrasolid** (TerraScan, TerraMatch, TerraModeler, TerraPhoto) sobre MicroStation y Spatix, TopoDOT, LiDAR360, LAStools, Leica Cyclone 3DR, Trimble RealWorks, ajuste de pasadas, gestión de trayectorias, clasificación y filtrado de suelo, líneas de quiebre, MDT/MDS |
 | Fotogrametría | **Trimble Inpho** (ApplicationsMaster, UASMaster), ERDAS IMAGINE 16.7 con ORIMA-LPS, Catalyst Professional (PCI Geomatica), Agisoft Metashape, RealityCapture, aerotriangulación, ajuste de bloque satelital estéreo, ortomosaicos, SfM, UAV/RPAS |
 | Geodesia y GNSS | RTK / PPK / **PPP** (CSRS-PPP, MARGEN, ITRF2020), Trimble Business Center, Leica Infinity, Inertial Explorer, transformaciones de Helmert, calibración de sitio, ajuste de redes por mínimos cuadrados, control de calidad de geoide, gestión de CRS/EPSG y datums, autor de la proyección local LTM-PTL |

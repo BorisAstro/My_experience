@@ -1,7 +1,7 @@
 version: 1
 project:
   title: Boris R. Fernandez Astro
-  description: Personal website of Boris R. Fernandez Astro — HD map engineer, LiDAR and photogrammetry specialist building Lanelet2 lane networks for autonomous vehicles.
+  description: Portfolio of Boris R. Fernandez Astro, specializing in lane-level HD map inputs, map QC, LiDAR and photogrammetry.
   # thumbnail: images/profile-thumbnail.webp
   # authors:
   #   - name: Boris R. Fernandez Astro
@@ -11,7 +11,8 @@ project:
   copyright: '2026'
   keywords:
     - HD Mapping
-    - Lanelet2
+    - Map QC
+    - Lane Connectivity
     - LiDAR
     - Photogrammetry
     - Geodesy
@@ -46,6 +47,7 @@ project:
     - file: pages/contact.md
     - file: pages/cv-es.md
 site:
+  title: Geospatial Engineering
   options:
     logo: logo.png
     logo_dark: logo.png
@@ -61,5 +63,4 @@ site:
       [astrogeomatics.com](https://astrogeomatics.com/) |
       [CV (PDF)](cv.pdf) |
       [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/) |
-      [Upwork (on request)](mailto:astrogeomatica@gmail.com?subject=Upwork%20profile%20link%20request) |
       [astrogeomatica@gmail.com](mailto:astrogeomatica@gmail.com)

@@ -12,7 +12,7 @@ keywords:
 
 # About
 
-I build the maps autonomous vehicles drive on — and everything upstream of them. Since July 2025 I produce lane-level **Lanelet HD maps** for autonomous trucking corridors in some states of USA: extracting lane markings, curbstones, road edges, stop lines, signs and traffic lights from mobile-mapping LiDAR point clouds, then assembling the connected lane network — boundaries, virtual and turning lines, cut lines at every intersection, slicing at condition changes, and the regulatory associations that bind lanes to signals and signage.
+Since July 2025, I have produced **lane-level inputs for HD maps** of U.S. autonomous trucking corridors. I extract lane markings, curbs, road edges, stop lines, traffic signs and signals from mobile-mapping LiDAR and imagery. I prepare lane geometry and connectivity through intersections and associate lanes with the applicable signs and signals.
 
 Behind that sits a decade in the part of the chain where centimeter accuracy is actually decided. I flew as the **Leica ALS70-HP / ALS80-HP sensor operator** on eighteen airborne campaigns, managed the processing of 385 km² of ALS LiDAR and 1,096 km² of stereo-satellite DEM and orthoimagery, and controlled geodetic networks, datums and projections closely enough to publish Bolivia's **LTM-PTL** standardized local projection proposal. Photogrammetry lecturer since 2016, founder of Astro Geomática, and an independent researcher by habit.
 
@@ -41,7 +41,7 @@ de la proyección LTM-PTL con parámetros normalizados para Bolivia"*.
 
 | Period | Position |
 |--------|----------|
-| Jul 2025--present | GIS Specialist — HD Mapping for Autonomous Vehicles, U.S. based company. (remote; USA) |
+| Jul 2025--present | GIS Specialist — HD Mapping for Autonomous Vehicles, U.S. autonomous trucking company (under NDA) |
 | Nov 2021--present | Founder and Principal Geospatial Engineer, Astro Geomática, La Paz, Bolivia |
 | 2016--2026 | Faculty, Geographic Engineering, Escuela Militar de Ingeniería (EMI) |
 | 2022--2024 | Specialist Consultant — LiDAR and Photogrammetry, Servicio Nacional de Aerofotogrametría (Bolivia's national aerial survey agency) |
@@ -55,16 +55,16 @@ de la proyección LTM-PTL con parámetros normalizados para Bolivia"*.
 
 ### GIS Specialist — HD Mapping for Autonomous Vehicles
 
-**U.S. based company** · remote · USA · Jul 2025 – present
+**U.S. autonomous trucking company (under NDA)** · remote · Jul 2025 – present
 
-- Produce lane-level **HD maps in Lanelet2 / OSM format** for public-road autonomous trucking corridors, working in JOSM and in the client's web platform.
-- Delivered **320 km of 3D HD cartography** along autonomous trucking corridors.
+- Produce **lane-level geospatial inputs for HD maps** of public-road autonomous trucking corridors in JOSM and the client's web platform.
+- Delivered **320 km of 3D lane-level cartography** as HD map inputs for autonomous trucking corridors.
 - Extract road features from mobile-mapping LiDAR point clouds and co-registered imagery: lane markings, curbstones, road edges, stop lines, traffic signs and traffic lights.
-- Assemble complete lane networks — boundaries, virtual and turning lines, cut lines at every intersection, slicing at condition changes — and build regulatory associations linking lanes to signals, stop lines and signage.
-- Built a **QGIS 4 plugin (Python / PyQGIS) with 50+ tools** that automates the HD-mapping workflow: lanelet centerline and turn-path generation, regulatory association tools, 2D-to-3D draping over the DTM, ID management, route-stationing tiling and a pre-delivery validator that checks every layer against the client's specification. Rolled out to the digitizing team through GitHub, with a public edition.
+- Prepare lane connectivity, boundaries, virtual and turning lines, intersection cut lines, and regulatory associations linking lanes to signals, stop lines and signage.
+- Built a **QGIS 4 plugin (Python / PyQGIS) with 50+ tools** that automates the HD-mapping workflow: lane centerline and turn-path generation, regulatory association tools, 2D-to-3D draping over the DTM, ID management, route-stationing tiling and a pre-delivery validator that checks every layer against the client's specification. Rolled out to the digitizing team through GitHub, with a public edition.
 - Built an **AI-based detection pipeline for vertical signage** that combines mobile-mapping imagery and LiDAR to locate stop and speed-limit signs (MUTCD R1-1, R2-1) and traffic-light heads, and extract each sign face as a 3D polygon tagged with its MUTCD code, using sign inventories from previous projects as training data.
 - Authored a **route-stationing tile-naming specification** for MMS point clouds — mile-based chainage along the route centerline and LiDAR trajectory, 2 GB per-tile ceiling — replacing square UTM-grid naming so tiling follows acquisition and route planning.
-- Coordinate and quality-check an in-house digitizing team; deliver signed technical documentation and coordinate daily with the client in English.
+- Use Python and SQL for map QC, coordinate an in-house digitizing team, deliver signed technical documentation and coordinate daily with the client in English.
 
 ### Founder and Principal Geospatial Engineer
 
@@ -72,7 +72,7 @@ de la proyección LTM-PTL con parámetros normalizados para Bolivia"*.
 
 - **385 km² of ALS LiDAR and photogrammetric processing** as project manager: LAS block creation, trajectory management, TerraMatch strip adjustment, DTM from classified point cloud, orthophoto mosaic and CAD thematic cartography.
 - **1,096 km² of stereo-satellite DEM and orthomosaics** as project manager: nine AOIs over Bolivia's main airports, block adjustment with GCPs and check points, breaklines, edited DEM, 1 m contours and 50 cm orthoimagery.
-- **4,413 ha of airborne LiDAR over Columbus, Ohio (USA)**: 85 % of the point cloud classified automatically, combining classification and segmentation methods with deep learning.
+- **4,413 ha of airborne LiDAR over Columbus, Ohio (USA)**: 85% of the point cloud classified automatically, combining classification and segmentation methods with deep learning.
 - **LiDAR classification and segmentation outsourcing** for engineering clients in Peru, including electrical transmission-corridor inspection datasets.
 - 3D geospatial modeling: 2D CAD planimetry extruded to 3D city models in ESRI CityEngine and BlenderGIS with rendered animations, and printable 3D models derived from imagery, LiDAR, DTM and DSM.
 - AWS EC2 GPU virtual workstations for processing peaks; Python automation across ArcGIS, QGIS and photogrammetric packages.

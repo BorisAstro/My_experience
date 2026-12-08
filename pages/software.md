@@ -4,7 +4,7 @@ description: Software, toolchains and sensors used in HD mapping, LiDAR, photogr
 keywords:
   - Software
   - Terrasolid
-  - Lanelet2
+  - Map QC
   - Photogrammetry
   - GIS
   - Python
@@ -12,7 +12,7 @@ keywords:
 
 # Software & Technical Stack
 
-The toolchain I work in daily, from lane-level HD map production to airborne LiDAR processing, photogrammetry, geodetic control and automation.
+The toolchain I work with for lane-level HD map inputs, airborne LiDAR processing, photogrammetry, geodetic control and automation.
 
 ---
 
@@ -20,7 +20,7 @@ The toolchain I work in daily, from lane-level HD map production to airborne LiD
 
 | Domain | Tools and methods |
 |--------|-------------------|
-| HD mapping / AV | **Lanelet2 (OSM)**, JOSM, lane-level network assembly, lane boundaries, virtual and turning lines, intersection cut lines, slicing at condition changes, regulatory associations, GeoJSON layer interchange, QA/QC against automated validation checks, corridor handoff and connectivity, route-stationing tiling specifications |
+| HD mapping / AV | Lane-level map inputs, JOSM, lane connectivity and boundaries, virtual and turning lines, intersection cut lines, regulatory associations, GeoJSON interchange, map QC with Python and SQL, route-stationing tiling specifications |
 | Point clouds | **Terrasolid suite** (TerraScan, TerraMatch, TerraModeler, TerraPhoto) on MicroStation and Spatix, TopoDOT, LiDAR360, LAStools, Leica Cyclone 3DR, Trimble RealWorks, strip adjustment, trajectory management, classification and ground filtering, breaklines, DTM/DSM |
 | Photogrammetry | **Trimble Inpho** (ApplicationsMaster, UASMaster), ERDAS IMAGINE 16.7 with ORIMA-LPS, Catalyst Professional (PCI Geomatica), Agisoft Metashape, RealityCapture, aerial triangulation, stereo-satellite block adjustment, orthomosaics, SfM, UAV/RPAS |
 | Geodesy and GNSS | RTK / PPK / **PPP** (CSRS-PPP, MARGEN, ITRF2020), Trimble Business Center, Leica Infinity, Inertial Explorer, Helmert transformations, site calibration, least-squares network adjustment, geoid QC, CRS/EPSG and datum management, author of the LTM-PTL local projection |

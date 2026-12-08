@@ -35,7 +35,6 @@ A reusable template for building academic CV websites with [MyST Markdown](https
 ├── Dockerfile                  # Docker build for full site
 ├── logo.png                    # Site logo
 ├── fav.ico                     # Favicon
-├── CNAME                       # Custom domain (optional)
 ├── pages/                      # Site content
 │   ├── about.md                # Biography, education, appointments
 │   ├── research.md             # Publications, grants, patents
