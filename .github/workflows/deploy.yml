@@ -18,10 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -63,7 +60,7 @@ jobs:
         run: python generate_cv.py
 
       - name: Compile CV PDF
-        run: typst compile cv.typ cv.pdf --font-path ./fonts --ignore-system-fonts
+        run: typst compile cv.typ "$RUNNER_TEMP/cv.pdf" --font-path ./fonts --ignore-system-fonts
 
       - name: Build HTML Assets
         env:
@@ -73,28 +70,32 @@ jobs:
       - name: Generate RSS and Atom feeds
         run: python generate_rss.py
 
-      - name: Rewrite localhost URLs in sitemap
+      - name: Set public URLs in sitemap
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           if [ -f ./_build/html/sitemap.xml ]; then
-            sed -i "s|http://localhost:[0-9]*|$SITE_URL|g" ./_build/html/sitemap.xml
+            sed -Ei "s#http://(localhost:[0-9]+|pre\.render)#$SITE_URL#g" ./_build/html/sitemap.xml
           fi
 
       - name: Inject Giscus comments into blog posts
         run: python inject_comments.py
 
-      - name: Copy static files and rewrite CV URL to stable path
-        run: |
-          cp cv.pdf ./_build/html/cv.pdf
-          # Rewrite hashed CV URL to stable /cv.pdf path
-          find ./_build/html -name "*.html" -exec sed -i 's|/build/cv-[a-f0-9]\{20,\}\.pdf|/cv.pdf|g' {} \;
+      - name: Copy CV PDF
+        run: cp "$RUNNER_TEMP/cv.pdf" ./_build/html/cv.pdf
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: "./_build/html"
 
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

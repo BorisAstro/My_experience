@@ -1,5 +1,5 @@
 ---
-title: Boris R. Fernandez Astro
+title: HD Mapping Portfolio
 subtitle: HD Map Engineer · LiDAR & Photogrammetry Specialist
 description: Boris R. Fernandez Astro delivers lane-level inputs for autonomous trucking HD maps and specializes in map QC, LiDAR and photogrammetry.
 ---
@@ -33,7 +33,7 @@ Leica ALS70/ALS80 LiDAR sensor operator, 2016–2017
 
 :::{grid-item}
 
-**HD Map Engineer** | **LiDAR & Photogrammetry Specialist**
+**Boris R. Fernandez Astro**
 
 La Paz, Bolivia · 16°30′S 68°09′W · UTC−4
 
@@ -42,7 +42,7 @@ La Paz, Bolivia · 16°30′S 68°09′W · UTC−4
 **Focus:** Lane-level HD map inputs, lane connectivity, map QC with Python and SQL, and LiDAR processing with TerraScan
 
 [astrogeomatics.com](https://astrogeomatics.com/) |
-[CV (PDF)](cv.pdf) |
+[CV (PDF)](/cv.pdf) |
 [Versión en español](pages/cv-es) |
 [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/)
 

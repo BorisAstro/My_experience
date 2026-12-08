@@ -47,7 +47,7 @@ project:
     - file: pages/contact.md
     - file: pages/cv-es.md
 site:
-  title: Geospatial Engineering
+  title: Boris R. Fernandez Astro
   options:
     logo: logo.png
     logo_dark: logo.png
@@ -61,6 +61,6 @@ site:
     footer: |
       [CV en español](pages/cv-es) |
       [astrogeomatics.com](https://astrogeomatics.com/) |
-      [CV (PDF)](cv.pdf) |
+      [CV (PDF)](/cv.pdf) |
       [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/) |
       [astrogeomatica@gmail.com](mailto:astrogeomatica@gmail.com)
