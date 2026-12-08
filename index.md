@@ -41,9 +41,9 @@ La Paz, Bolivia · 16°30′S 68°09′W · UTC−4
 
 **Focus:** Lane-level HD map inputs, lane connectivity, map QC with Python and SQL, and LiDAR processing with TerraScan
 
-[astrogeomatics.com](https://astrogeomatics.com/) |
-[CV (PDF)](/cv.pdf) |
-[Versión en español](pages/cv-es) |
+[CV in English (PDF)](/cv.pdf) |
+[CV en español](pages/cv-es) |
+[Astro Geomática (company site)](https://astrogeomatics.com/) |
 [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/)
 
 :::
@@ -56,10 +56,10 @@ La Paz, Bolivia · 16°30′S 68°09′W · UTC−4
 - **Jul 2025 – present** · GIS Specialist, HD Mapping · U.S. autonomous trucking company (under NDA)
 - **Nov 2021 – present** · Founder & Principal Geospatial Engineer · Astro Geomática
 - **2016–2026** · Geographic Engineering faculty · Escuela Militar de Ingeniería (EMI)
-- **2022–2024** · LiDAR and Photogrammetry Consultant · Servicio Nacional de Aerofotogrametría
+- **2022–2024** · Project-based LiDAR and Photogrammetry Consultant · Servicio Nacional de Aerofotogrametría
 - **Dec 2015 – Dec 2018** · Head of Project Evaluation · Servicio Nacional de Aerofotogrametría
 
-[Full experience and education →](pages/about)
+[Full experience and education →](pages/about#professional-experience)
 
 ---
 
@@ -134,7 +134,7 @@ Toolchain, sensors and automation
 
 :::{card} Teaching 🎓
 :link: pages/teaching
-University and graduate courses since 2016
+EMI teaching appointments, 2016–2026, and courses at other institutions
 :::
 
 :::{card} Talks 🎤

@@ -18,6 +18,30 @@ Behind that sits a decade in the part of the chain where centimeter accuracy is 
 
 ---
 
+## Selected Results
+
+| Scale | Work delivered |
+|-------|----------------|
+| **320 km** | 3D lane-level cartography delivered as HD map inputs for autonomous trucking corridors |
+| **4,413 ha** | Airborne LiDAR in Columbus, Ohio, with 85% of points classified automatically using deep learning |
+| **18 airborne campaigns** | Leica ALS70/ALS80 LiDAR sensor operator, 2016–2017 |
+
+---
+
+## Professional Experience
+
+| Period | Position |
+|--------|----------|
+| Jul 2025--present | GIS Specialist — HD Mapping for Autonomous Vehicles, U.S. autonomous trucking company (under NDA) |
+| Nov 2021--present | Founder and Principal Geospatial Engineer, Astro Geomática, La Paz, Bolivia |
+| 2016--2026 | Faculty, Geographic Engineering, Escuela Militar de Ingeniería (EMI) |
+| 2022--2024 | Project-based LiDAR and photogrammetry consultant, Servicio Nacional de Aerofotogrametría (Bolivia's national aerial survey agency) |
+| 2019--2021 | Spatial Information Lead / Cartography Lead, Wildlife Conservation Society Bolivia |
+| Dec 2015--Dec 2018 | Head, Project Evaluation Section, Servicio Nacional de Aerofotogrametría |
+| 2014--2015 | GIS and Remote Sensing Consultant — FAO, OTCA, Instituto Geográfico Militar, NetDesign-IT |
+
+---
+
 ## Education
 
 | Year | Degree | Institution | Dissertation/Thesis |
@@ -34,20 +58,6 @@ Spanish records; proper names are kept in Spanish. M.Sc. thesis: *"Estrategia di
 Software como Servicio para el fortalecimiento del Proceso de Enseñanza y Aprendizaje en la Carrera de
 Ingeniería Geográfica – Escuela Militar de Ingeniería"*. B.Sc. thesis: *"Propuesta para la implementación
 de la proyección LTM-PTL con parámetros normalizados para Bolivia"*.
-
----
-
-## Appointments
-
-| Period | Position |
-|--------|----------|
-| Jul 2025--present | GIS Specialist — HD Mapping for Autonomous Vehicles, U.S. autonomous trucking company (under NDA) |
-| Nov 2021--present | Founder and Principal Geospatial Engineer, Astro Geomática, La Paz, Bolivia |
-| 2016--2026 | Faculty, Geographic Engineering, Escuela Militar de Ingeniería (EMI) |
-| 2022--2024 | Specialist Consultant — LiDAR and Photogrammetry, Servicio Nacional de Aerofotogrametría (Bolivia's national aerial survey agency) |
-| 2019--2021 | Spatial Information Lead / Cartography Lead, Wildlife Conservation Society Bolivia |
-| Dec 2015--Dec 2018 | Head, Project Evaluation Section, Servicio Nacional de Aerofotogrametría |
-| 2014--2015 | GIS and Remote Sensing Consultant — FAO, OTCA, Instituto Geográfico Militar, NetDesign-IT |
 
 ---
 

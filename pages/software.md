@@ -36,7 +36,7 @@ Licensed in house: Agisoft Metashape and LiDAR360. The rest I work with in clien
 
 | Tool | What it does |
 |------|--------------|
-| **QGIS plugin** (in-house) | Bundles the geoprocessing tools and Python scripts I use most in production into a single QGIS plugin |
+| **QGIS 4 plugin** (in-house) | 50+ Python and PyQGIS tools for lane-level HD map inputs, including centerline and turn-path generation and pre-delivery layer validation |
 | **Inpho ⇄ Metashape project converter** | Translates photogrammetric project definitions between Trimble Inpho and Agisoft Metashape in both directions, so a block can move between the two without rebuilding it |
 
 ---
@@ -45,7 +45,7 @@ Licensed in house: Agisoft Metashape and LiDAR360. The rest I work with in clien
 
 | Equipment | Role |
 |-----------|------|
-| **Leica ALS70-HP / ALS80-HP** with RCD30 metric camera | Airborne sensor operator on 18 campaigns, including the ALS80-HP calibration flight |
+| **Leica ALS70-HP / ALS80-HP** with RCD30 metric camera | Airborne sensor operator on 18 campaigns (2016–2017), including the ALS80-HP calibration flight |
 | Leica CloudPro, IPAS CO+, FramePro, Inertial Explorer | Airborne LiDAR mission control, trajectory and camera data processing |
 | DJI Matrice 300 RTK, Phantom 4 RTK | UAV/RPAS photogrammetric acquisition and training |
 | Leica FlexLine TS06 total station, differential GNSS | Ground control, checkpoints and topographic survey |

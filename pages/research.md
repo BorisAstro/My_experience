@@ -14,10 +14,12 @@ keywords:
 
 My applied research sits where geodesy, photogrammetry and LiDAR meet production cartography: how map projections distort the surfaces we bill and regulate, how airborne and mobile sensors can be pushed to centimeter accuracy, and how those products feed 3D city models and autonomous-vehicle maps.
 
+[Applied LiDAR classification results from Columbus, Ohio](about#selected-results)
+
 ## Research Areas
 
 - Lane-level inputs for autonomous vehicle HD maps, including lane connectivity and map QC
-- Airborne and mobile LiDAR: classification, strip adjustment, DTM/DSM
+- Airborne and mobile LiDAR: point cloud classification and segmentation with deep learning, strip adjustment, DTM/DSM
 - Photogrammetry: aerial triangulation, stereo-satellite DEM, SfM and UAV/RPAS
 - Geodesy, map projections and local topographic planes
 - GIS, remote sensing and artificial intelligence applied to point clouds and imagery

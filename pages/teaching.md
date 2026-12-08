@@ -11,7 +11,7 @@ keywords:
 
 # Teaching
 
-I have taught photogrammetry, LiDAR, cartography, geodesy and geospatial programming since 2016, at undergraduate and graduate level in Bolivia, and as an invited instructor in Peru and Mexico. At the Escuela Militar de Ingeniería I hold faculty rank Category D.
+I teach photogrammetry, LiDAR, cartography, geodesy and geospatial programming at undergraduate and graduate level in Bolivia and as an invited instructor in Peru and Mexico. My teaching appointments at the Escuela Militar de Ingeniería (EMI) ran from 2016 to 2026. I started there as an interim Geoinformatics lecturer and taught a total station refresher course in 2015.
 
 ## Courses at Escuela Militar de Ingeniería (EMI)
 
@@ -57,6 +57,8 @@ I have taught photogrammetry, LiDAR, cartography, geodesy and geospatial program
 | Course | Title | Semesters |
 |--------|-------|-----------|
 | Spatial Network Analysis | Escuela Militar de Topografía del Ejército, NCO advanced training school | 2015 |
+
+[Professional workshops, including LiDAR and AI courses in Peru and Mexico](talks#workshop-host)
 
 ---
 

@@ -16,7 +16,7 @@ keywords:
 La Paz, Bolivia · 16°30′S 68°09′W · UTC−4 · Registro profesional **R.N.I. 32.280**
 
 [astrogeomatica@gmail.com](mailto:astrogeomatica@gmail.com) ·
-[astrogeomatics.com](https://astrogeomatics.com/) ·
+[Astro Geomática (sitio corporativo)](https://astrogeomatics.com/) ·
 [LinkedIn](https://www.linkedin.com/in/boris-roger-fernandez-astro-893594b4/) ·
 [CV en inglés (PDF)](/cv.pdf)
 
@@ -51,7 +51,7 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 | Jul 2025--actualidad | Especialista SIG — Cartografía HD para vehículos autónomos, empresa estadounidense de transporte autónomo de carga (bajo NDA) |
 | Nov 2021--actualidad | Fundador y Principal Ingeniero Geoespacial, Astro Geomática, La Paz |
 | 2016--2026 | Docente, Carrera de Ingeniería Geográfica, Escuela Militar de Ingeniería (EMI) |
-| 2022--2024 | Consultor especialista en LiDAR y fotogrametría, Servicio Nacional de Aerofotogrametría |
+| 2022--2024 | Consultor por proyecto en LiDAR y fotogrametría, Servicio Nacional de Aerofotogrametría |
 | 2019--2021 | Responsable de información espacial / cartografía, Wildlife Conservation Society Bolivia |
 | Dic 2015--Dic 2018 | Jefe de la Sección Evaluación de Proyectos, Servicio Nacional de Aerofotogrametría |
 | 2014--2015 | Consultor en SIG y teledetección — FAO, OTCA, Instituto Geográfico Militar, NetDesign-IT |
@@ -64,6 +64,8 @@ Detrás de eso hay una década en la parte de la cadena donde realmente se decid
 - Entrega de **320 km de cartografía 3D a nivel de carril** como insumo para mapas HD de corredores de transporte autónomo.
 - Extracción de elementos viales desde nubes de puntos LiDAR de sistemas móviles de mapeo e imagen corregistrada: marcas viales, cordones, bordes de calzada, líneas de parada, señales verticales y semáforos.
 - Preparación de la conectividad y los límites de carril, líneas virtuales y de giro, líneas de corte en intersecciones y asociaciones regulatorias que vinculan carriles con semáforos, líneas de parada y señalización.
+- Desarrollo de un **complemento para QGIS 4 (Python y PyQGIS) con más de 50 herramientas** para generar ejes de carril y trayectorias de giro, proyectar geometrías sobre el MDT y validar las capas antes de la entrega. Cuenta con una edición pública.
+- Desarrollo de un flujo de detección con IA que combina LiDAR móvil e imágenes para localizar señales de parada, límites de velocidad y semáforos, y extraer caras de señales como polígonos 3D.
 - Autoría de una **especificación de nomenclatura de teselas por estacionamiento de ruta** para nubes de puntos MMS: progresiva en millas a lo largo del eje de la ruta y de la trayectoria LiDAR, con techo de 2 GB por tesela, en reemplazo de la nomenclatura por grilla UTM cuadrada, de modo que el teselado siga la adquisición y la planificación de ruta.
 - Control de calidad cartográfico con Python y SQL, coordinación de un equipo de digitalización, entrega de documentación técnica firmada y coordinación diaria con el cliente en inglés.
 
@@ -143,6 +145,8 @@ Producción de planimetría municipal de Cobija (Instituto Geográfico Militar);
 ## Docencia
 
 ### Escuela Militar de Ingeniería (EMI)
+
+Docencia universitaria en la EMI entre 2016 y 2026, iniciada con Geoinformática como docente interino. En 2015 impartí un curso de actualización en estación total.
 
 | Asignatura | Programa | Gestiones |
 |------------|----------|-----------|
@@ -233,6 +237,7 @@ Producción de planimetría municipal de Cobija (Instituto Geográfico Militar);
 
 | Año | Distinción |
 |-----|------------|
+| 2026 | **Reconocimiento a la trayectoria «Julio Sanjinés Goytia»** por contribuir al prestigio de la Escuela Militar de Ingeniería |
 | 2018--2021 | Diploma al mérito docente (cuatro años consecutivos), Universidad Loyola |
 | 2016 | Memorándum de felicitaciones, Servicio Nacional de Aerofotogrametría |
 | 2015 | **Primer lugar, Premio Internacional Francisco Coello, XVI convocatoria** — Escuela Politécnica Superior, Universidad de Jaén, España |
@@ -278,14 +283,14 @@ Licencias propias: Agisoft Metashape y LiDAR360. El resto lo trabajo en entornos
 
 | Herramienta | Qué hace |
 |-------------|----------|
-| **Plugin QGIS** (propio) | Reúne en un solo plugin las herramientas de geoproceso y los scripts de Python que más uso en producción |
+| **Complemento para QGIS 4** (propio) | Más de 50 herramientas en Python y PyQGIS para preparar insumos de cartografía HD y validar las capas antes de la entrega |
 | **Conversor de proyectos Inpho ⇄ Metashape** | Traduce definiciones de proyecto fotogramétrico entre Trimble Inpho y Agisoft Metashape en ambos sentidos, de modo que un bloque pase de uno a otro sin rehacerlo |
 
 ### Sensores y equipamiento de campo
 
 | Equipo | Rol |
 |--------|-----|
-| **Leica ALS70-HP / ALS80-HP** con cámara métrica RCD30 | Operador de sensor aerotransportado en 18 campañas, incluido el vuelo de calibración del ALS80-HP |
+| **Leica ALS70-HP / ALS80-HP** con cámara métrica RCD30 | Operador de sensor aerotransportado en 18 campañas (2016–2017), incluido el vuelo de calibración del ALS80-HP |
 | Leica CloudPro, IPAS CO+, FramePro, Inertial Explorer | Control de misión LiDAR aerotransportado, trayectorias y datos de cámara |
 | DJI Matrice 300 RTK, Phantom 4 RTK | Adquisición fotogramétrica con UAV/RPAS y capacitación |
 | Estación total Leica FlexLine TS06, GNSS diferencial | Control terrestre, puntos de chequeo y levantamiento topográfico |

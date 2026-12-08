@@ -308,22 +308,6 @@ def gen_education(about):
     return "\n\n".join(lines)
 
 
-def gen_appointments(about):
-    """Generate Academic Appointments section from about.md."""
-    section = extract_section(about, "## Appointments")
-    rows = parse_table(section)
-    if not rows:
-        return ""
-    lines = ["= Academic Appointments\n"]
-    items = []
-    for row in rows:
-        period = escape_typst(row.get("Period", ""))
-        position = escape_typst(row.get("Position", ""))
-        items.append(f"  - {period}: {position}")
-    lines.append("#resume-item[\n" + "\n".join(items) + "\n]")
-    return "\n\n".join(lines)
-
-
 def gen_research_areas(research):
     """Generate Research Areas section from research.md."""
     section = extract_section(research, "## Research Areas")
@@ -553,7 +537,9 @@ def _gen_talks_section(talks, heading, cv_title, include_summary=False):
 
 def gen_workshops(talks):
     """Generate Workshops section from talks.md."""
-    return _gen_talks_section(talks, "## Workshop Host", "Workshops")
+    section = _gen_talks_section(talks, "## Workshop Host", "Workshops")
+    # ponytail: This break fits the current CV. Recheck pagination if section lengths change.
+    return f"#pagebreak(weak: true)\n\n{section}" if section else ""
 
 
 def gen_invited_talks(talks):
@@ -633,10 +619,16 @@ def main():
     awards = read_file(pages, "awards.md")
     services = read_file(pages, "services.md")
 
+    experience = []
+    for heading in ("Selected Results", "Professional Experience"):
+        items = table_to_items(extract_section(about, f"## {heading}"))
+        if items:
+            experience.append(f"= {heading}\n\n{items}")
+
     sections = [
         gen_preamble(),
+        *experience,
         gen_education(about),
-        gen_appointments(about),
         gen_research_areas(research),
         gen_patents(research),
         gen_awards(awards),
